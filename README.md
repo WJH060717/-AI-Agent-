@@ -96,7 +96,7 @@ npm ci
 npm run dev
 ```
 
-打开 `http://127.0.0.1:5173/`，用 `admin` 令牌连接；演示数据集已经包含 D1 合成事件。也可以按 `zeek`、`linux_auth`、`linux_audit`、`suricata` 来源导入 `data/fixtures/d1/` 对应 JSONL。
+打开 `http://127.0.0.1:5173/`，用 `admin` 令牌连接；演示数据集会尝试导入 D1 的四类合成日志，并预载 [两份合成 DoS/DDoS 抓包](data/fixtures/demo_flood/manifest.json)。在「查看异常」中可核查两条 R19 TCP 洪泛候选，每份抓包分别观测到 1 个和 4 个来源 IP，活动范围均为未知。D1 原有 Linux 认证和审计样本与当前导入格式不兼容，初始化时会进入隔离记录。
 
 ## 样例流程
 

@@ -11,6 +11,8 @@ node_modules/
 dist/
 artifacts/
 *.pcap
+!/data/fixtures/demo_flood/single-source.pcap
+!/data/fixtures/demo_flood/multi-source.pcap
 *.pcapng
 *.log
 data/raw/

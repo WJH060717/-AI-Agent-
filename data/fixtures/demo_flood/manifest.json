@@ -1,0 +1,23 @@
+{
+  "provenance_type": "synthetic",
+  "split": "development",
+  "authorized_scope": "Offline import and evidence review only. No traffic was transmitted.",
+  "construction": "Header-only synthetic Ethernet/IPv4/TCP records with zeroed MAC addresses and checksums, no payload, and documentation-range IPv4 addresses.",
+  "expected_behavior": "One R19 DoS/DDoS-TCP_Flood candidate per capture. Campaign scope remains unknown.",
+  "raw_objects": [
+    {
+      "path": "single-source.pcap",
+      "sha256": "3b1346f87b4be6f7cf87318033892b8c4b9b612363d4d6b4cefac55a9e88115b",
+      "byte_size": 4504,
+      "record_count": 64,
+      "observed_source_ip_count": 1
+    },
+    {
+      "path": "multi-source.pcap",
+      "sha256": "1d034ecdbed450d7fdc59cdb734ab218b284f31c4c07255218f358f45fec7cb4",
+      "byte_size": 4504,
+      "record_count": 64,
+      "observed_source_ip_count": 4
+    }
+  ]
+}
